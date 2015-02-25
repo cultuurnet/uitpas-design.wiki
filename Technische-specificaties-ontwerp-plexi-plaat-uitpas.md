@@ -14,21 +14,21 @@ Wij hebben in ons ontwerp ook overal 2 mm overlap (bleed) voorzien tussen 2 vers
 
 In deze repo zit ook een voorbeeld Illustrator-file met volgende lagen:
 
-1. **METAAL**
--- afmetingen & uitsnijdingen van het metalen frame
--- oppervlakte en positie van display- en scanzone
+1. **METAAL**  
+ - afmetingen & uitsnijdingen van het metalen frame
+ - oppervlakte en positie van display- en scanzone
 
 2. **PLEXI**
--- afmetingen van plaat
--- CYAAN = hulplaag om de transparante laag te testen
--- als je deze aanzet en het display wordt wit, dan is er iets fout!
+ - afmetingen van plaat
+ - CYAAN = hulplaag om de transparante laag te testen
+ - als je deze aanzet en het display wordt wit, dan is er iets fout!
 
 3. **ONTWERP**
--- basisontwerp (niet voor zeefdruk)
+ - basisontwerp (niet voor zeefdruk)
 
 4. **ZEEFDRUK**
--- ontwerp op maat van zeefdrukproces
--- voorzien van enkel mm overlap tussen verschillende kleurgangen
--- uitgaande van deze volgorde: 1. Zwart -> 2. Grijs -> 3. Geel -> 4. Wit
+ - ontwerp op maat van zeefdrukproces
+ - voorzien van enkel mm overlap tussen verschillende kleurgangen
+ - uitgaande van deze volgorde: 1. Zwart -> 2. Grijs -> 3. Geel -> 4. Wit
 
 Indien er iets niet helemaal duidelijk, aarzel niet om een afspraak te maken met je partnermedewerker voor een demo. Eén 3D-model zegt meer dan 1000 woorden :-) En het bespaart achteraf veel gedoe.
