@@ -32,3 +32,5 @@ In deze repo zit ook een voorbeeld Illustrator-file met volgende lagen:
  - uitgaande van deze volgorde: 1. Zwart -> 2. Grijs -> 3. Geel -> 4. Wit
 
 Indien er iets niet helemaal duidelijk, aarzel niet om een afspraak te maken met je partnermedewerker voor een demo. Eén 3D-model zegt meer dan 1000 woorden :-) En het bespaart achteraf veel gedoe.
+
+[Download bronbestanden](https://github.com/cultuurnet/uitpas-design/archive/master.zip)
