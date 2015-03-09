@@ -24,7 +24,7 @@ Wij hebben in ons ontwerp ook overal 2 mm overlap (bleed) voorzien tussen 2 vers
 ----------
 
 
-Bij de voorbeeld bronbestanden zit ook een voorbeeld Illustrator-file met volgende lagen:
+Bij de bronbestanden zit ook een voorbeeld Illustrator-file met volgende lagen:
 
 1. **METAAL**  
  - afmetingen & uitsnijdingen van het metalen frame
