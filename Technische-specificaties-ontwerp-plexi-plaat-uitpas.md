@@ -42,6 +42,9 @@ Bij de bronbestanden zit ook een voorbeeld Illustrator-file met volgende lagen:
  - ontwerp op maat van zeefdrukproces
  - voorzien van enkel mm overlap tussen verschillende kleurgangen
  - uitgaande van deze volgorde: 1. Zwart -> 2. Grijs -> 3. Geel -> 4. Wit
+ - deze volgorde moet je aanpassen afhankelijk van je ontwerp
+ - de donkerste kleur moet altijd bovenaan komen
+ - enkel de onderliggende lagen hebben overlap van 2 mm nodig
 
 Indien er iets niet helemaal duidelijk, aarzel niet om een afspraak te maken met je partnermedewerker voor een demo. Eén 3D-model zegt meer dan 1000 woorden :-) En het bespaart achteraf veel gedoe.
 
