@@ -3,7 +3,8 @@
 * goede kennis van Adobe Illustrator
 
 
-Belangrijkste om te weten: bij ontwerpen voor print is de drager meestal wit en wordt er enkel gedrukt wat je in de PDF ziet. Voor zeefdruk op een transparante plaat wordt alle kleur die aanwezig is in het bestand (en ook wit dus) volledig gedrukt. Per kleur moet er dus best een aparte laag gemaakt worden, die enkel bevat wat er effectief zichtbaar is en gedrukt moet worden. Dus geen witte vlakken ergens bovenop leggen om er zogezegd transparant te laten uitzien ;-)
+**Belangrijk om te weten:**
+bij ontwerpen voor print is de drager meestal wit en wordt er enkel gedrukt wat je in de PDF ziet. Voor zeefdruk op een transparante plaat wordt alle kleur die aanwezig is in het bestand (en ook wit dus) volledig gedrukt. Per kleur moet er dus best een aparte laag gemaakt worden, die enkel bevat wat er effectief zichtbaar is en gedrukt moet worden. Dus geen witte vlakken ergens bovenop leggen om er zogezegd transparant te laten uitzien ;-)
 
 Je moet ervan uitgaan dat de donkerste laag eerst gedrukt wordt op de transparante plaat (om het doorschijnen van onderliggende lagen te vermijden). Vervolgens de andere kleuren en dan nog eens met wit. Dat wit mag uiteraard wel over de volledige plaat. Behalve waar het venster voor de display zit en ev. aan de randen als je die transparant wilt. Het wit wordt ook 2 x gedrukt om goed te dekken.
 
