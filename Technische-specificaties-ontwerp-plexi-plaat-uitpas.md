@@ -1,5 +1,5 @@
 **Min. voorwaarden alvorens te starten:**
-* een demo-sessie door CultuurNet Vlaanderen met gedetailleerde toelichting over het zeefdrukproces
+* demo-sessie door CultuurNet Vlaanderen met gedetailleerde toelichting over het zeefdrukproces
 * goede kennis van Adobe Illustrator
 
 
